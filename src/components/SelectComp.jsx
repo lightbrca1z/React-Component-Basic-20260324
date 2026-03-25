@@ -1,6 +1,6 @@
 import { useRef } from 'react';
-import BannerMember, { BannerNew, BannerEnv } from './Banners';
-import './Banners.css';
+import BannerMember, { BannerNew, BannerEnv } from './Banners.jsx';
+import './css/Banners.css';
 
 export default function SelectComp() {
   const components = [BannerMember, BannerNew, BannerEnv];
