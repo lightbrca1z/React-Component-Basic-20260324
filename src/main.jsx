@@ -7,6 +7,8 @@ import books from './book.js'
 import ForNest from './components/ForNest.jsx'
 import SelectComp from './components/SelectComp.jsx'
 import SelectStyle from './components/SelectStyle.jsx'
+import EventMouse from './components/EventMouse.jsx'
+import EventCompare from './components/EventCompare.jsx'
 
 /** フルリロードのたびに light / dark を交互に切り替える */
 const SELECT_STYLE_MODE_KEY = 'component-basic-select-style-mode'
@@ -19,6 +21,12 @@ createRoot(document.getElementById('root')).render(
     {/* <ForList src={books} /> */}
     {/* <ForNest src={books} /> */}
     {/* <SelectComp /> */}
-    <SelectStyle mode={styleMode} />
+    {/* <SelectStyle mode={styleMode} /> */}
+    {/* <EventMouse
+      alt="ロゴ画像"
+      defaultSrc="https://www.web-deli.com/image/linkbanner_l.gif"
+      afterSrc="https://www.web-deli.com/image/home_chara.gif"
+    /> */}
+    <EventCompare/>  
   </StrictMode>
 )
